@@ -17,3 +17,16 @@ Due to 05/22/2020
 -유재연(팀장) : 1,3,5 Function 담당, README&Wiki 작성
 
 -양성진(팀원) : 2,4,6 Function 담당
+
+**코드 출력 결과(예시)**
+size compare
+000 is bigger 또는 sizes are equal
+
+block compare
+000 is bigger 또는 sizes are equal
+
+data compare
+000 is early 또는 same time
+
+time compare
+000 is early 또는 same time
