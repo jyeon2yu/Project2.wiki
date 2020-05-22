@@ -19,6 +19,7 @@ Due to 05/22/2020
 -양성진(팀원) : 2,4,6 Function 담당
 
 **코드 출력 결과(예시)**
+
 size compare
 000 is bigger 또는 sizes are equal
 
